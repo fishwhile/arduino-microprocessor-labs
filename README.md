@@ -13,10 +13,7 @@
 
 每個實驗資料夾裡都有 `.ino` 程式與實驗報告 `report.pdf`，報告內含電路接線說明。
 
-<p>
-  <img src="docs/media/01_led_two_button_modes.gif" width="240" alt="兩按鍵控制 LED 模式">
-  <img src="docs/media/02_led_pwm_brightness_blink.gif" width="240" alt="按鍵控制 LED 亮度與閃爍">
-</p>
+<img src="docs/media/led_pwm_brightness_blink.gif" width="480" alt="實驗 02：以兩顆按鍵控制 LED 亮度與閃爍頻率">
 
 ## 實驗內容
 
